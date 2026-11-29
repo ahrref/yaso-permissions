@@ -86,6 +86,15 @@ if ( $with_gf ) {
 	update_option( 'yaso_test_forms', array( 'a' => $form_a, 'b' => $form_b ) );
 }
 
+if ( ! $with_gf ) {
+	// "Requires Plugins: gravityforms" blocks normal activation without Gravity Forms; for the
+	// Gravity-Forms-free test run, enable the plugin directly and run its activation routine.
+	update_option( 'active_plugins', array( 'yaso-permissions/yaso-permissions.php' ) );
+	require_once WP_PLUGIN_DIR . '/yaso-permissions/yaso-permissions.php';
+	Yaso\Permissions\Installer::activate();
+	echo "installed (without Gravity Forms)\n";
+	exit( 0 );
+}
 $result = activate_plugin( 'yaso-permissions/yaso-permissions.php' );
 if ( is_wp_error( $result ) ) {
 	fwrite( STDERR, 'Yaso: ' . $result->get_error_message() . "\n" );

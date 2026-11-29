@@ -23,7 +23,7 @@ $_SERVER['REQUEST_URI'] = '/';
 
 require $yaso_root . '/wp-load.php';
 require_once ABSPATH . 'wp-admin/includes/plugin.php';
-if ( ! is_plugin_active( 'yaso-permissions/yaso-permissions.php' ) ) {
+if ( ! is_plugin_active( 'yaso-permissions/yaso-permissions.php' ) && class_exists( 'GFAPI' ) ) {
 	activate_plugin( 'yaso-permissions/yaso-permissions.php' );
 }
 require __DIR__ . '/class-yaso-test-case.php';
