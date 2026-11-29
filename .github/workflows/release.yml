@@ -1,0 +1,34 @@
+# Builds yaso-permissions.zip (installable plugin) and attaches it to the GitHub release.
+# Bump "Version:" and YASO_PERMISSIONS_VERSION in yaso-permissions.php first, then publish a release vX.Y.Z.
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the tag matches the plugin version
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          HEADER=$(grep -m1 -E '^\s*\*\s*Version:' yaso-permissions.php | awk '{print $NF}')
+          CONST=$(grep -oP "YASO_PERMISSIONS_VERSION', '\K[0-9.]+" yaso-permissions.php)
+          echo "tag=$TAG header=$HEADER const=$CONST"
+          test "$TAG" = "$HEADER" && test "$TAG" = "$CONST"
+      - name: PHP syntax check
+        run: find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l > /dev/null
+      - name: Build zip (export-ignore keeps tests and tooling out)
+        run: |
+          mkdir -p build/yaso-permissions
+          git archive --format=tar HEAD | tar -x -C build/yaso-permissions
+          cd build && zip -qr yaso-permissions.zip yaso-permissions && unzip -l yaso-permissions.zip | tail -1
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" build/yaso-permissions.zip --clobber

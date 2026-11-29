@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<ruleset name="Yaso permissions">
+	<description>WordPress Coding Standards for Yaso permissions.</description>
+	<file>.</file>
+	<exclude-pattern>vendor/*</exclude-pattern>
+	<exclude-pattern>tests/*</exclude-pattern>
+	<exclude-pattern>tools/*</exclude-pattern>
+	<exclude-pattern>languages/*</exclude-pattern>
+	<exclude-pattern>assets/*</exclude-pattern>
+	<!-- Shared vendor update client, maintained outside this plugin. -->
+	<exclude-pattern>includes/update/class-ahm-client.php</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<arg value="sp"/>
+	<config name="minimum_wp_version" value="6.6"/>
+	<config name="testVersion" value="8.1-"/>
+	<rule ref="WordPress-Extra"/>
+	<rule ref="WordPress-Docs"/>
+	<rule ref="PHPCompatibilityWP"/>
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="yaso-permissions"/>
+			</property>
+		</properties>
+	</rule>
+	<!-- Hook callbacks must accept the arguments WordPress passes, used or not. -->
+	<rule ref="Generic.CodeAnalysis.UnusedFunctionParameter">
+		<severity>0</severity>
+	</rule>
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="yaso_manage_permissions"/>
+				<element value="gravityforms_edit_forms"/>
+				<element value="gravityforms_view_entries"/>
+			</property>
+		</properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="yaso"/>
+				<element value="Yaso"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>

@@ -1,0 +1,807 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Yaso permissions\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: yaso-permissions\n"
+
+#: includes/class-plugin.php:220
+msgid ""
+"Yaso permissions needs Gravity Forms. Until Gravity Forms is active, no "
+"permission rules are applied."
+msgstr ""
+"تحتاج Yaso permissions إلى Gravity Forms. لن تُطبَّق أي قاعدة صلاحيات حتى "
+"تُفعَّل Gravity Forms."
+
+#: includes/enforcement/class-admin-guard.php:286
+#: includes/enforcement/class-admin-guard.php:288
+#: includes/admin/class-admin.php:110 includes/admin/class-admin.php:314
+#: includes/admin/class-form-tab.php:61 includes/admin/class-form-tab.php:85
+#: includes/admin/class-user-search.php:35
+#: includes/integrations/class-rest-api.php:254
+msgid "Sorry, you are not allowed to do that."
+msgstr "عذرًا، غير مسموح لك بهذا الإجراء."
+
+#: includes/admin/class-admin.php:42 includes/admin/class-admin.php:122
+msgid "Yaso permissions"
+msgstr "Yaso permissions"
+
+#: includes/admin/class-admin.php:55 includes/admin/class-admin.php:116
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/admin/class-admin.php:117
+msgid "Default rules"
+msgstr "القواعد الافتراضية"
+
+#: includes/admin/class-admin.php:118 includes/admin/class-admin.php:465
+msgid "Import"
+msgstr "الاستيراد"
+
+#: includes/admin/class-admin.php:119
+msgid "Check a user"
+msgstr "فحص مستخدم"
+
+#: includes/admin/class-admin.php:120 includes/admin/class-admin.php:146
+msgid "Audit log"
+msgstr "سجل التدقيق"
+
+#: includes/admin/class-admin.php:139
+msgid "Enforcement"
+msgstr "التطبيق"
+
+#: includes/admin/class-admin.php:140
+msgid "Apply permission rules"
+msgstr "تطبيق قواعد الصلاحيات"
+
+#: includes/admin/class-admin.php:140
+msgid ""
+"When off, Gravity Forms behaves as if this plugin were not installed. Rules "
+"are kept."
+msgstr ""
+"عند الإيقاف تعمل Gravity Forms كأن الإضافة غير مثبّتة، وتبقى القواعد محفوظة."
+
+#: includes/admin/class-admin.php:141
+msgid "Apply rules to administrators"
+msgstr "تطبيق القواعد على المديرين"
+
+#: includes/admin/class-admin.php:141
+msgid ""
+"Off by default. Users who can manage Yaso permissions are always exempt, so "
+"you cannot lock yourself out."
+msgstr ""
+"معطّل افتراضيًا. مَن يملك صلاحية إدارة Yaso permissions مستثنى دائمًا، فلا "
+"يمكن أن تقفل الباب على نفسك."
+
+#: includes/admin/class-admin.php:142
+msgid "Refuse unclear background requests"
+msgstr "رفض الطلبات الخلفية غير الواضحة"
+
+#: includes/admin/class-admin.php:142
+msgid ""
+"Recommended. A Gravity Forms background request that needs a form permission"
+" but does not say which form is refused for restricted users."
+msgstr ""
+"موصى به. يُرفض للمستخدمين المقيّدين أي طلب خلفي من Gravity Forms يحتاج "
+"صلاحية على نموذج دون أن يحدد النموذج."
+
+#: includes/admin/class-admin.php:143
+msgid "User role in conditional logic"
+msgstr "دور المستخدم في المنطق الشرطي"
+
+#: includes/admin/class-admin.php:143
+msgid ""
+"Adds \"User role\" to Gravity Forms conditional logic, so fields can be "
+"shown or hidden by the role of the person filling in the form."
+msgstr ""
+"يضيف «دور المستخدم» إلى المنطق الشرطي في Gravity Forms لإظهار الحقول أو "
+"إخفائها حسب دور من يملأ النموذج."
+
+#: includes/admin/class-admin.php:146
+msgid "Keep the log (days)"
+msgstr "مدة الاحتفاظ بالسجل (بالأيام)"
+
+#: includes/admin/class-admin.php:148
+msgid "Updates"
+msgstr "التحديثات"
+
+#: includes/admin/class-admin.php:149
+msgid "Licensed updates"
+msgstr "التحديثات المرخّصة"
+
+#: includes/admin/class-admin.php:149
+msgid ""
+"Off by default. When on, the plugin contacts the vendor update server "
+"(ahm.mero.pw) to check the licence and download new versions; it sends the "
+"licence key, the site address and the installed version, nothing else. "
+"Permissions are enforced whatever the licence state."
+msgstr ""
+"معطّل افتراضيًا. عند التفعيل تتصل الإضافة بخادم التحديثات (ahm.mero.pw) "
+"للتحقق من الترخيص وتنزيل الإصدارات الجديدة، وترسل مفتاح الترخيص وعنوان "
+"الموقع والإصدار المثبّت فقط. تبقى الصلاحيات مطبّقة مهما كانت حالة الترخيص."
+
+#: includes/admin/class-admin.php:151
+msgid "Save settings"
+msgstr "حفظ الإعدادات"
+
+#: includes/admin/class-admin.php:156
+msgid "Update licence"
+msgstr "ترخيص التحديثات"
+
+#: includes/admin/class-admin.php:166
+msgid ""
+"Form rules copied to every new form while \"Apply to new forms\" is on. "
+"Existing forms are not changed. Entry rules depend on a form's fields, so "
+"they are set on each form."
+msgstr ""
+"قواعد النماذج التي تُنسخ إلى كل نموذج جديد ما دام خيار «تطبيق على النماذج "
+"الجديدة» مفعّلًا. لا تتغير النماذج الحالية. قواعد الإدخالات تعتمد على حقول "
+"كل نموذج، لذا تُضبط في كل نموذج على حدة."
+
+#: includes/admin/class-admin.php:168
+msgid "Apply to new forms"
+msgstr "تطبيق على النماذج الجديدة"
+
+#: includes/admin/class-admin.php:170
+msgid "Save default rules"
+msgstr "حفظ القواعد الافتراضية"
+
+#: includes/admin/class-admin.php:180
+msgid "Import from Advanced Permissions for Gravity Forms"
+msgstr "الاستيراد من Advanced Permissions for Gravity Forms"
+
+#: includes/admin/class-admin.php:181
+msgid ""
+"Reads the rules saved by that plugin and converts them. The old rules are "
+"only read: they are never changed or deleted, and the old plugin keeps "
+"working until you deactivate it."
+msgstr ""
+"يقرأ القواعد التي حفظتها تلك الإضافة ويحوّلها. القواعد القديمة تُقرأ فقط ولا"
+" تُعدَّل ولا تُحذف، وتستمر الإضافة القديمة في العمل حتى تعطّلها."
+
+#: includes/admin/class-admin.php:183
+msgid "No rules from that plugin were found on this site."
+msgstr "لم يُعثر على قواعد من تلك الإضافة في هذا الموقع."
+
+#: includes/admin/class-admin.php:189
+#, php-format
+msgid ""
+"Forms: %1$d · form rules: %2$d · entry rules: %3$d · skipped: %4$d · "
+"behaviour changes under \"deny wins\": %5$d"
+msgstr ""
+"النماذج: %1$d · قواعد النماذج: %2$d · قواعد الإدخالات: %3$d · المتجاوَزة: "
+"%4$d · تغيّرات السلوك بسبب «المنع يغلب»: %5$d"
+
+#: includes/admin/class-admin.php:190 includes/admin/class-admin.php:238
+#: includes/admin/class-admin.php:284 includes/rules/class-capabilities.php:82
+#: includes/migration/class-importer.php:176
+msgid "Form"
+msgstr "النموذج"
+
+#: includes/admin/class-admin.php:190
+msgid "Rules"
+msgstr "القواعد"
+
+#: includes/admin/class-admin.php:190
+msgid "Notes"
+msgstr "ملاحظات"
+
+#: includes/admin/class-admin.php:192
+msgid "in trash"
+msgstr "في سلة المحذوفات"
+
+#: includes/admin/class-admin.php:194
+#, php-format
+msgid "%1$d form · %2$d entry"
+msgstr "%1$d للنموذج · %2$d للإدخالات"
+
+#: includes/admin/class-admin.php:198
+#, php-format
+msgid "Permissions not available on this site, left out: %s"
+msgstr "صلاحيات غير متاحة في هذا الموقع وأُهملت: %s"
+
+#: includes/admin/class-admin.php:202
+#, php-format
+msgid "%1$s · %2$s: %3$s → %4$s"
+msgstr "%1$s · %2$s: %3$s ← %4$s"
+
+#: includes/admin/class-admin.php:206
+#, php-format
+msgid ""
+"Several entry rules apply to: %s. They are now combined (deny wins) instead "
+"of using only the last one."
+msgstr ""
+"أكثر من قاعدة إدخالات تنطبق على: %s. تُدمج الآن (المنع يغلب) بدل الاكتفاء "
+"بآخر قاعدة."
+
+#: includes/admin/class-admin.php:213
+msgid "Replace rules already set in Yaso permissions for these forms"
+msgstr "استبدال القواعد الموجودة في Yaso permissions لهذه النماذج"
+
+#: includes/admin/class-admin.php:214
+msgid "Import now"
+msgstr "استورد الآن"
+
+#: includes/admin/class-admin.php:214
+msgid "Import the rules shown above?"
+msgstr "استيراد القواعد المعروضة أعلاه؟"
+
+#: includes/admin/class-admin.php:228 includes/admin/class-admin.php:284
+msgid "User"
+msgstr "المستخدم"
+
+#: includes/admin/class-admin.php:243
+msgid "Check"
+msgstr "افحص"
+
+#: includes/admin/class-admin.php:252
+msgid "This user is exempt: rules never restrict them."
+msgstr "هذا المستخدم مستثنى: لا تقيّده القواعد أبدًا."
+
+#: includes/admin/class-admin.php:256
+msgid "Permission"
+msgstr "الصلاحية"
+
+#: includes/admin/class-admin.php:256
+msgid "Without rules"
+msgstr "بدون قواعد"
+
+#: includes/admin/class-admin.php:256
+msgid "Rules say"
+msgstr "حكم القواعد"
+
+#: includes/admin/class-admin.php:256
+msgid "Result"
+msgstr "النتيجة"
+
+#: includes/admin/class-admin.php:263 includes/admin/class-admin.php:263
+msgid "Yes"
+msgstr "نعم"
+
+#: includes/admin/class-admin.php:263 includes/admin/class-admin.php:263
+msgid "No"
+msgstr "لا"
+
+#: includes/admin/class-admin.php:269
+msgid "Entries: no entry rule restricts this user on this form."
+msgstr "الإدخالات: لا تقيّد أي قاعدة إدخالات هذا المستخدم في هذا النموذج."
+
+#: includes/admin/class-admin.php:269
+#, php-format
+msgid "Entries: entry rules let this user reach %d entries of this form."
+msgstr ""
+"الإدخالات: تسمح القواعد لهذا المستخدم بالوصول إلى %d من إدخالات هذا النموذج."
+
+#: includes/admin/class-admin.php:282
+msgid "Export CSV"
+msgstr "تصدير CSV"
+
+#: includes/admin/class-admin.php:284
+msgid "When (UTC)"
+msgstr "الوقت (UTC)"
+
+#: includes/admin/class-admin.php:284
+msgid "Action"
+msgstr "الإجراء"
+
+#: includes/admin/class-admin.php:284
+msgid "Details"
+msgstr "التفاصيل"
+
+#: includes/admin/class-admin.php:290
+msgid "Nothing recorded yet."
+msgstr "لا يوجد ما سُجّل بعد."
+
+#: includes/admin/class-admin.php:341
+#, php-format
+msgid "Imported: %1$d forms · kept as they were: %2$d · failed: %3$d"
+msgstr "استُورد: %1$d نموذجًا · بقي كما هو: %2$d · فشل: %3$d"
+
+#: includes/admin/class-admin.php:349
+msgid "Unknown action."
+msgstr "إجراء غير معروف."
+
+#: includes/admin/class-admin.php:411
+msgid "On"
+msgstr "مفعّل"
+
+#: includes/admin/class-admin.php:438
+msgid "Nothing was saved."
+msgstr "لم يُحفظ شيء."
+
+#: includes/admin/class-admin.php:438
+msgid "Saved."
+msgstr "تم الحفظ."
+
+#: includes/admin/class-admin.php:449
+msgid "Allowed"
+msgstr "مسموح"
+
+#: includes/admin/class-admin.php:450
+msgid "Denied"
+msgstr "ممنوع"
+
+#: includes/admin/class-admin.php:451
+#: includes/admin/class-editor-strings.php:45
+msgid "Inherit"
+msgstr "وراثة"
+
+#: includes/admin/class-admin.php:462
+msgid "Rules saved"
+msgstr "حُفظت القواعد"
+
+#: includes/admin/class-admin.php:463
+msgid "Default rules saved"
+msgstr "حُفظت القواعد الافتراضية"
+
+#: includes/admin/class-admin.php:464
+msgid "Settings saved"
+msgstr "حُفظت الإعدادات"
+
+#: includes/admin/class-admin.php:466
+msgid "Rules copied"
+msgstr "نُسخت القواعد"
+
+#: includes/admin/class-admin.php:467
+msgid "Rules deleted with the form"
+msgstr "حُذفت القواعد مع النموذج"
+
+#: includes/admin/class-admin.php:468
+msgid "Access refused"
+msgstr "رُفض الوصول"
+
+#: includes/admin/class-editor-strings.php:24
+msgid "Form permissions"
+msgstr "صلاحيات النموذج"
+
+#: includes/admin/class-editor-strings.php:25
+msgid ""
+"What the targeted roles or users may do with this form and its entries."
+msgstr "ما يمكن للأدوار أو المستخدمين المستهدفين فعله بهذا النموذج وإدخالاته."
+
+#: includes/admin/class-editor-strings.php:26
+msgid "Entry permissions"
+msgstr "صلاحيات الإدخالات"
+
+#: includes/admin/class-editor-strings.php:27
+msgid ""
+"Which entries of this form the targeted roles or users can reach (list, "
+"single entry, print, export, REST API, Views)."
+msgstr ""
+"أي إدخالات هذا النموذج يمكن للأدوار أو المستخدمين المستهدفين الوصول إليها "
+"(القائمة، الإدخال المفرد، الطباعة، التصدير، REST API، العروض)."
+
+#: includes/admin/class-editor-strings.php:28
+msgid "Add rule by role"
+msgstr "إضافة قاعدة حسب الدور"
+
+#: includes/admin/class-editor-strings.php:29
+msgid "Add rule by user"
+msgstr "إضافة قاعدة حسب المستخدم"
+
+#: includes/admin/class-editor-strings.php:30
+msgid "No rules: everyone keeps their normal access."
+msgstr "لا توجد قواعد: يحتفظ الجميع بوصولهم المعتاد."
+
+#: includes/admin/class-editor-strings.php:31
+msgid "Rule name (optional)"
+msgstr "اسم القاعدة (اختياري)"
+
+#: includes/admin/class-editor-strings.php:32
+msgid "Rule"
+msgstr "القاعدة"
+
+#: includes/admin/class-editor-strings.php:33
+msgid "Roles"
+msgstr "الأدوار"
+
+#: includes/admin/class-editor-strings.php:34
+msgid "Users"
+msgstr "المستخدمون"
+
+#: includes/admin/class-editor-strings.php:35
+msgid "Applies to"
+msgstr "تنطبق على"
+
+#: includes/admin/class-editor-strings.php:36
+msgid "these"
+msgstr "هؤلاء"
+
+#: includes/admin/class-editor-strings.php:37
+msgid "everyone except these"
+msgstr "الجميع عدا هؤلاء"
+
+#: includes/admin/class-editor-strings.php:38
+msgid "Type 2 or more letters to search users"
+msgstr "اكتب حرفين أو أكثر للبحث عن المستخدمين"
+
+#: includes/admin/class-editor-strings.php:39
+msgid "Remove"
+msgstr "إزالة"
+
+#: includes/admin/class-editor-strings.php:40
+msgid "Delete rule"
+msgstr "حذف القاعدة"
+
+#: includes/admin/class-editor-strings.php:41
+msgid "Delete this rule?"
+msgstr "حذف هذه القاعدة؟"
+
+#: includes/admin/class-editor-strings.php:42
+msgid "Move up"
+msgstr "تحريك لأعلى"
+
+#: includes/admin/class-editor-strings.php:43
+msgid "Move down"
+msgstr "تحريك لأسفل"
+
+#: includes/admin/class-editor-strings.php:44
+msgid "Deny"
+msgstr "منع"
+
+#: includes/admin/class-editor-strings.php:46
+msgid "Allow"
+msgstr "سماح"
+
+#: includes/admin/class-editor-strings.php:47
+msgid "Set all:"
+msgstr "ضبط الكل:"
+
+#: includes/admin/class-editor-strings.php:48
+msgid "These users"
+msgstr "هؤلاء المستخدمون"
+
+#: includes/admin/class-editor-strings.php:49
+msgid "can see"
+msgstr "يرون"
+
+#: includes/admin/class-editor-strings.php:50
+msgid "cannot see"
+msgstr "لا يرون"
+
+#: includes/admin/class-editor-strings.php:51
+msgid "all entries"
+msgstr "كل الإدخالات"
+
+#: includes/admin/class-editor-strings.php:52
+msgid "entries matching all of these conditions"
+msgstr "الإدخالات المطابقة لكل هذه الشروط"
+
+#: includes/admin/class-editor-strings.php:53
+msgid "entries matching any of these conditions"
+msgstr "الإدخالات المطابقة لأي من هذه الشروط"
+
+#: includes/admin/class-editor-strings.php:54
+msgid "Add condition"
+msgstr "إضافة شرط"
+
+#: includes/admin/class-editor-strings.php:55
+msgid "Field"
+msgstr "الحقل"
+
+#: includes/admin/class-editor-strings.php:56
+msgid "Entry details"
+msgstr "بيانات الإدخال"
+
+#: includes/admin/class-editor-strings.php:57
+msgid "Value"
+msgstr "القيمة"
+
+#: includes/admin/class-editor-strings.php:58
+msgid "Tip: use {current_user} as the value to mean the user who is looking."
+msgstr "تلميح: استخدم {current_user} قيمةً لتعني المستخدم الذي يتصفح."
+
+#: includes/admin/class-editor-strings.php:59
+msgid "is"
+msgstr "يساوي"
+
+#: includes/admin/class-editor-strings.php:60
+msgid "is not"
+msgstr "لا يساوي"
+
+#: includes/admin/class-editor-strings.php:61
+msgid "greater than"
+msgstr "أكبر من"
+
+#: includes/admin/class-editor-strings.php:62
+msgid "less than"
+msgstr "أصغر من"
+
+#: includes/admin/class-editor-strings.php:63
+msgid "contains"
+msgstr "يحتوي"
+
+#: includes/admin/class-editor-strings.php:64
+msgid "starts with"
+msgstr "يبدأ بـ"
+
+#: includes/admin/class-editor-strings.php:65
+msgid "ends with"
+msgstr "ينتهي بـ"
+
+#: includes/admin/class-editor-strings.php:66
+msgid "Every rule needs at least one role or user."
+msgstr "كل قاعدة تحتاج دورًا أو مستخدمًا واحدًا على الأقل."
+
+#: includes/admin/class-editor-strings.php:67
+msgid ""
+"A condition-based entry rule needs at least one condition with a field."
+msgstr ""
+"قاعدة الإدخالات المبنية على شروط تحتاج شرطًا واحدًا على الأقل بحقل محدد."
+
+#: includes/admin/class-editor-strings.php:68
+msgid "Search failed."
+msgstr "فشل البحث."
+
+#: includes/admin/class-editor-strings.php:69
+msgid "No users found."
+msgstr "لم يُعثر على مستخدمين."
+
+#: includes/admin/class-editor.php:78
+msgid "The rules editor needs JavaScript."
+msgstr "محرر القواعد يحتاج JavaScript."
+
+#: includes/admin/class-editor.php:164
+msgid "Created by (user ID)"
+msgstr "أنشأه (رقم المستخدم)"
+
+#: includes/admin/class-editor.php:165
+msgid "Date created"
+msgstr "تاريخ الإنشاء"
+
+#: includes/admin/class-editor.php:166
+msgid "Source URL"
+msgstr "رابط المصدر"
+
+#: includes/admin/class-editor.php:167
+msgid "Payment status"
+msgstr "حالة الدفع"
+
+#: includes/admin/class-editor.php:168
+msgid "Transaction ID"
+msgstr "رقم المعاملة"
+
+#: includes/admin/class-editor.php:169
+msgid "Starred"
+msgstr "مميّز بنجمة"
+
+#: includes/admin/class-editor.php:170
+msgid "Read"
+msgstr "مقروء"
+
+#: includes/admin/class-editor.php:171
+msgid "Status"
+msgstr "الحالة"
+
+#: includes/admin/class-form-tab.php:45 includes/admin/class-form-tab.php:58
+msgid "Permissions"
+msgstr "الصلاحيات"
+
+#: includes/admin/class-form-tab.php:65
+msgid ""
+"Rules apply to everyone except administrators and users who manage Yaso "
+"permissions. When several rules apply to a user, a denial always wins over "
+"an allowance; \"Inherit\" keeps the user's normal access."
+msgstr ""
+"تنطبق القواعد على الجميع عدا المديرين ومَن يدير Yaso permissions. إذا انطبقت"
+" عدة قواعد على مستخدم فالمنع يغلب السماح دائمًا، و«وراثة» تُبقي وصوله "
+"المعتاد."
+
+#: includes/admin/class-form-tab.php:69
+msgid "Save permissions"
+msgstr "حفظ الصلاحيات"
+
+#: includes/admin/class-form-tab.php:71
+msgid "Check what a user can do on this form"
+msgstr "افحص ما يستطيعه مستخدم في هذا النموذج"
+
+#: includes/admin/class-form-tab.php:115 includes/admin/class-form-tab.php:119
+msgid "The rules could not be read."
+msgstr "تعذّرت قراءة القواعد."
+
+#: includes/admin/class-form-tab.php:139
+msgid "The rules could not be saved. Nothing was changed."
+msgstr "تعذّر حفظ القواعد، ولم يتغيّر شيء."
+
+#: includes/admin/class-user-search.php:40
+msgid "Too many searches. Wait a minute and try again."
+msgstr "عمليات بحث كثيرة. انتظر دقيقة ثم حاول مجددًا."
+
+#: includes/rules/class-capabilities.php:54
+msgid "Preview form"
+msgstr "معاينة النموذج"
+
+#: includes/rules/class-capabilities.php:55
+msgid "Edit form fields"
+msgstr "تعديل حقول النموذج"
+
+#: includes/rules/class-capabilities.php:56
+msgid "Edit form settings"
+msgstr "تعديل إعدادات النموذج"
+
+#: includes/rules/class-capabilities.php:57
+msgid "Edit notifications"
+msgstr "تعديل الإشعارات"
+
+#: includes/rules/class-capabilities.php:58
+msgid "Edit confirmations"
+msgstr "تعديل رسائل التأكيد"
+
+#: includes/rules/class-capabilities.php:59
+msgid "Delete form"
+msgstr "حذف النموذج"
+
+#: includes/rules/class-capabilities.php:60
+msgid "Duplicate form"
+msgstr "نسخ النموذج"
+
+#: includes/rules/class-capabilities.php:63
+msgid "View entries"
+msgstr "عرض الإدخالات"
+
+#: includes/rules/class-capabilities.php:64
+msgid "Edit entries"
+msgstr "تعديل الإدخالات"
+
+#: includes/rules/class-capabilities.php:65
+msgid "Delete entries"
+msgstr "حذف الإدخالات"
+
+#: includes/rules/class-capabilities.php:66
+msgid "Export entries"
+msgstr "تصدير الإدخالات"
+
+#: includes/rules/class-capabilities.php:69
+msgid "View notes"
+msgstr "عرض الملاحظات"
+
+#: includes/rules/class-capabilities.php:70
+msgid "Add and edit notes"
+msgstr "إضافة الملاحظات وتعديلها"
+
+#: includes/rules/class-capabilities.php:83
+msgid "Entries"
+msgstr "الإدخالات"
+
+#: includes/rules/class-capabilities.php:84
+msgid "Entry notes"
+msgstr "ملاحظات الإدخالات"
+
+#: includes/rules/class-capabilities.php:85
+msgid "Add-on feeds and settings"
+msgstr "خلاصات وإعدادات الإضافات"
+
+#: includes/rules/class-validator.php:57
+msgid "The rules must be a list."
+msgstr "يجب أن تكون القواعد قائمة."
+
+#: includes/rules/class-validator.php:61
+#, php-format
+msgid "A form can have at most %d rules of each kind."
+msgstr "للنموذج %d قاعدة كحد أقصى من كل نوع."
+
+#: includes/rules/class-validator.php:68
+#, php-format
+msgid "Rule %1$d: %2$s"
+msgstr "القاعدة %1$d: %2$s"
+
+#: includes/rules/class-validator.php:90
+msgid "the permissions must be a list."
+msgstr "يجب أن تكون الصلاحيات قائمة."
+
+#: includes/rules/class-validator.php:94
+msgid "it contains an unknown permission."
+msgstr "تحتوي صلاحية غير معروفة."
+
+#: includes/rules/class-validator.php:100
+msgid "a permission has an unknown state."
+msgstr "لإحدى الصلاحيات حالة غير معروفة."
+
+#: includes/rules/class-validator.php:123
+msgid "unknown effect."
+msgstr "أثر غير معروف."
+
+#: includes/rules/class-validator.php:126
+msgid "unknown entry selection."
+msgstr "اختيار إدخالات غير معروف."
+
+#: includes/rules/class-validator.php:132
+msgid "a condition-based rule needs at least one condition."
+msgstr "القاعدة المبنية على شروط تحتاج شرطًا واحدًا على الأقل."
+
+#: includes/rules/class-validator.php:136
+#, php-format
+msgid "at most %d conditions per rule."
+msgstr "%d شرطًا كحد أقصى لكل قاعدة."
+
+#: includes/rules/class-validator.php:162
+msgid "a condition is malformed."
+msgstr "أحد الشروط غير صالح."
+
+#: includes/rules/class-validator.php:169
+msgid "a condition uses an unknown field."
+msgstr "أحد الشروط يستخدم حقلًا غير معروف."
+
+#: includes/rules/class-validator.php:172
+msgid "a condition uses a field that is not in this form."
+msgstr "أحد الشروط يستخدم حقلًا ليس في هذا النموذج."
+
+#: includes/rules/class-validator.php:175
+msgid "a condition uses an unknown operator."
+msgstr "أحد الشروط يستخدم عاملًا غير معروف."
+
+#: includes/rules/class-validator.php:178
+msgid "a condition value must be text."
+msgstr "قيمة الشرط يجب أن تكون نصًّا."
+
+#: includes/rules/class-validator.php:182
+msgid "a condition value is too long."
+msgstr "قيمة الشرط طويلة جدًا."
+
+#: includes/rules/class-validator.php:199
+msgid "it is malformed."
+msgstr "صيغتها غير صالحة."
+
+#: includes/rules/class-validator.php:204
+msgid "choose whether it targets roles or users."
+msgstr "اختر هل تستهدف أدوارًا أم مستخدمين."
+
+#: includes/rules/class-validator.php:207
+msgid "unknown target operator."
+msgstr "عامل استهداف غير معروف."
+
+#: includes/rules/class-validator.php:231
+msgid "choose at least one role or user."
+msgstr "اختر دورًا أو مستخدمًا واحدًا على الأقل."
+
+#: includes/rules/class-validator.php:235
+#, php-format
+msgid "at most %d roles or users per rule."
+msgstr "%d دورًا أو مستخدمًا كحد أقصى لكل قاعدة."
+
+#: includes/rules/class-validator.php:242
+msgid "it targets a role that does not exist."
+msgstr "تستهدف دورًا غير موجود."
+
+#: includes/rules/class-validator.php:251
+#: includes/rules/class-validator.php:264
+msgid "it targets a user that does not exist."
+msgstr "تستهدف مستخدمًا غير موجود."
+
+#: includes/integrations/class-gf-abilities.php:220
+#, php-format
+msgid "Permission denied for \"%s\"."
+msgstr "تم رفض الصلاحية لـ «%s»."
+
+#: includes/integrations/class-role-logic.php:84
+msgid "Not logged in"
+msgstr "غير مسجّل الدخول"
+
+#: includes/integrations/class-role-logic.php:99
+msgid "User role"
+msgstr "دور المستخدم"
+
+#: includes/migration/class-importer.php:147
+msgid "The form no longer exists."
+msgstr "النموذج لم يعد موجودًا."
+
+#: includes/migration/class-importer.php:176
+#, php-format
+msgid "%1$s rule %2$d"
+msgstr "قاعدة %1$s رقم %2$d"
+
+#: includes/migration/class-importer.php:176
+msgid "Entry"
+msgstr "الإدخالات"
+
+#: includes/migration/class-importer.php:178
+msgid "unreadable."
+msgstr "غير مقروءة."
+
+#: includes/migration/class-importer.php:183
+msgid "none of its roles or users exist any more."
+msgstr "لم يعد أي من أدوارها أو مستخدميها موجودًا."

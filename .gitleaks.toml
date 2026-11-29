@@ -1,0 +1,9 @@
+# Secret scanning. Tests plant obviously fake values (marked PLANTED) on purpose; tests/ is allow-listed.
+title = "Yaso permissions"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Synthetic values used by the tests"
+paths = ['''^tests/''']

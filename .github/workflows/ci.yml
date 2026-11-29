@@ -1,0 +1,100 @@
+# Runs on every push: coding standards, static analysis, tests on a throw-away WordPress, secret scan.
+#
+# Gravity Forms is commercial and is not in this repository. The Gravity Forms dependent PHPUnit
+# tests and the end-to-end security tests run when the repository secret GF_ZIP_URL points to a
+# private download of the gravityforms zip; without it they are reported as skipped.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: PHPCS + PHPStan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.1'
+          tools: composer
+          coverage: none
+      - run: composer install --no-interaction --no-progress
+      - name: PHP syntax (8.1)
+        run: find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l > /dev/null
+      - name: PHPCS (WordPress Coding Standards)
+        run: vendor/bin/phpcs
+      - name: PHPStan
+        run: vendor/bin/phpstan analyse --memory-limit=1G --no-progress
+      - name: Translations are complete
+        run: pip install polib && python3 tools/make_pot.py && python3 tools/build_l10n.py
+
+  tests:
+    name: PHPUnit + end-to-end (PHP ${{ matrix.php }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.1', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mysqli, mbstring, zip
+          tools: composer, wp-cli
+          coverage: none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: composer install --no-interaction --no-progress
+      - name: Start MySQL
+        run: sudo systemctl start mysql.service
+      - name: Download WordPress
+        run: wp core download --path=/tmp/wp-src --quiet
+      - name: Gravity Forms (optional, from a private URL)
+        env:
+          GF_ZIP_URL: ${{ secrets.GF_ZIP_URL }}
+        run: |
+          if [ -n "$GF_ZIP_URL" ]; then
+            curl -fsSL "$GF_ZIP_URL" -o /tmp/gf.zip && unzip -q /tmp/gf.zip -d /tmp/gf && echo "YASO_GF_SOURCE=/tmp/gf/gravityforms" >> "$GITHUB_ENV"
+          else
+            echo "::warning::GF_ZIP_URL not set: Gravity Forms dependent tests are skipped."
+          fi
+      - name: Build the throw-away test site
+        env:
+          YASO_WP_SOURCE: /tmp/wp-src
+          YASO_DB_SOCKET: /var/run/mysqld/mysqld.sock
+          YASO_DB_ROOT_PASSWORD: root
+          YASO_DB_HOST: 127.0.0.1
+        run: bash tests/local/setup.sh < /dev/null
+      - name: PHPUnit
+        run: vendor/bin/phpunit
+      - name: End-to-end and security tests
+        if: env.YASO_GF_SOURCE != ''
+        run: python3 tests/e2e/run.py
+      - name: Rules editor (jsdom)
+        run: npm install --no-save --silent jsdom@24 && node tests/js/editor.test.js
+      - name: Logs on failure
+        if: failure()
+        run: tail -n 50 /tmp/yaso-test/php.log /tmp/yaso-test/site/wp-content/debug.log || true
+
+  secrets:
+    name: Secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: gitleaks
+        run: docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:latest detect --source /repo --config /repo/.gitleaks.toml --redact --no-banner
+      - name: No site data, dumps, archives or Gravity Forms code in the repository
+        run: |
+          if git ls-files | grep -Ei '\.(sql|zip|gz|tgz|bak|pem|key|p12|env)$|(^|/)wp-config\.php$|(^|/)gravityforms/'; then
+            echo 'Forbidden file committed.'; exit 1
+          fi

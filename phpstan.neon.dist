@@ -1,0 +1,27 @@
+parameters:
+	level: 6
+	paths:
+		- yaso-permissions.php
+		- uninstall.php
+		- includes
+	excludePaths:
+		analyse:
+			- includes/update/class-ahm-client.php
+	bootstrapFiles:
+		- tests/phpstan-bootstrap.php
+	scanFiles:
+		- vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+		- includes/update/class-ahm-client.php
+		- tests/gf-stubs.php
+	treatPhpDocTypesAsCertain: false
+	dynamicConstantNames:
+		- ABSPATH
+		- YASO_PERMISSIONS_VERSION
+		- YASO_PERMISSIONS_FILE
+		- YASO_PERMISSIONS_DIR
+		- YASO_PERMISSIONS_URL
+	ignoreErrors:
+		# Defensive checks for older Gravity Forms versions; the stubs describe the current API.
+		-
+			identifier: function.alreadyNarrowedType
+			reportUnmatched: false

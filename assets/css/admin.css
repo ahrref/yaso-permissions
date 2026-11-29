@@ -1,0 +1,130 @@
+/* Yaso permissions — admin styles. Logical properties keep the layout right in RTL and LTR. */
+.yaso-wrap .yaso-box {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 4px 20px 16px;
+	margin-block: 16px;
+	max-inline-size: 1100px;
+}
+.yaso-section {
+	margin-block: 16px 24px;
+}
+.yaso-card {
+	border: 1px solid #c3c4c7;
+	border-inline-start: 4px solid #2271b1;
+	border-radius: 6px;
+	background: #fff;
+	padding: 12px 16px;
+	margin-block: 12px;
+}
+.yaso-section-entry .yaso-card {
+	border-inline-start-color: #8c5e00;
+}
+.yaso-card-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+.yaso-card-tools .button-link {
+	margin-inline-start: 8px;
+	text-decoration: none;
+}
+.yaso-danger {
+	color: #b32d2e !important;
+}
+.yaso-roles,
+.yaso-users {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 8px 12px;
+	margin-block: 8px;
+}
+.yaso-chip-check {
+	display: inline-block;
+	margin-inline-end: 16px;
+	margin-block: 4px;
+}
+.yaso-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-block-end: 8px;
+}
+.yaso-chip {
+	background: #f0f6fc;
+	border: 1px solid #72aee6;
+	border-radius: 12px;
+	padding: 2px 10px;
+}
+.yaso-chip .button-link {
+	margin-inline-start: 6px;
+	text-decoration: none;
+}
+.yaso-results {
+	margin: 4px 0 0;
+	max-block-size: 220px;
+	overflow: auto;
+}
+.yaso-results li {
+	margin: 0;
+	padding: 2px 0;
+}
+.yaso-status {
+	margin-inline-start: 8px;
+	color: #646970;
+}
+.yaso-cap-table {
+	margin-block: 8px 12px;
+	max-inline-size: 760px;
+}
+.yaso-cap-table th[scope="row"] {
+	font-weight: 400;
+}
+.yaso-cap-table td,
+.yaso-cap-table thead th:not(:first-child) {
+	text-align: center;
+	inline-size: 90px;
+}
+.yaso-cap-table td.yaso-state-deny:has(input:checked) {
+	background: #fcf0f1;
+}
+.yaso-cap-table td.yaso-state-allow:has(input:checked) {
+	background: #edfaef;
+}
+.yaso-setall .yaso-state-deny {
+	color: #b32d2e;
+}
+.yaso-setall .yaso-state-allow {
+	color: #00701a;
+}
+.yaso-condition {
+	margin-block: 6px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+.yaso-condition select {
+	max-inline-size: 320px;
+}
+.yaso-details {
+	display: block;
+	white-space: pre-wrap;
+	word-break: break-all;
+	font-size: 11px;
+	max-inline-size: 520px;
+}
+.yaso-import ul {
+	margin: 0;
+	padding-inline-start: 18px;
+	list-style: disc;
+}
+@media (max-width: 782px) {
+	.yaso-cap-table td,
+	.yaso-cap-table thead th:not(:first-child) {
+		inline-size: auto;
+	}
+}

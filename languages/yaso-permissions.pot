@@ -1,0 +1,777 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Yaso permissions\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: yaso-permissions\n"
+
+#: includes/class-plugin.php:220
+msgid ""
+"Yaso permissions needs Gravity Forms. Until Gravity Forms is active, no "
+"permission rules are applied."
+msgstr ""
+
+#: includes/enforcement/class-admin-guard.php:286
+#: includes/enforcement/class-admin-guard.php:288
+#: includes/admin/class-admin.php:110 includes/admin/class-admin.php:314
+#: includes/admin/class-form-tab.php:61 includes/admin/class-form-tab.php:85
+#: includes/admin/class-user-search.php:35
+#: includes/integrations/class-rest-api.php:254
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/admin/class-admin.php:42 includes/admin/class-admin.php:122
+msgid "Yaso permissions"
+msgstr ""
+
+#: includes/admin/class-admin.php:55 includes/admin/class-admin.php:116
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:117
+msgid "Default rules"
+msgstr ""
+
+#: includes/admin/class-admin.php:118 includes/admin/class-admin.php:465
+msgid "Import"
+msgstr ""
+
+#: includes/admin/class-admin.php:119
+msgid "Check a user"
+msgstr ""
+
+#: includes/admin/class-admin.php:120 includes/admin/class-admin.php:146
+msgid "Audit log"
+msgstr ""
+
+#: includes/admin/class-admin.php:139
+msgid "Enforcement"
+msgstr ""
+
+#: includes/admin/class-admin.php:140
+msgid "Apply permission rules"
+msgstr ""
+
+#: includes/admin/class-admin.php:140
+msgid ""
+"When off, Gravity Forms behaves as if this plugin were not installed. Rules "
+"are kept."
+msgstr ""
+
+#: includes/admin/class-admin.php:141
+msgid "Apply rules to administrators"
+msgstr ""
+
+#: includes/admin/class-admin.php:141
+msgid ""
+"Off by default. Users who can manage Yaso permissions are always exempt, so "
+"you cannot lock yourself out."
+msgstr ""
+
+#: includes/admin/class-admin.php:142
+msgid "Refuse unclear background requests"
+msgstr ""
+
+#: includes/admin/class-admin.php:142
+msgid ""
+"Recommended. A Gravity Forms background request that needs a form permission"
+" but does not say which form is refused for restricted users."
+msgstr ""
+
+#: includes/admin/class-admin.php:143
+msgid "User role in conditional logic"
+msgstr ""
+
+#: includes/admin/class-admin.php:143
+msgid ""
+"Adds \"User role\" to Gravity Forms conditional logic, so fields can be "
+"shown or hidden by the role of the person filling in the form."
+msgstr ""
+
+#: includes/admin/class-admin.php:146
+msgid "Keep the log (days)"
+msgstr ""
+
+#: includes/admin/class-admin.php:148
+msgid "Updates"
+msgstr ""
+
+#: includes/admin/class-admin.php:149
+msgid "Licensed updates"
+msgstr ""
+
+#: includes/admin/class-admin.php:149
+msgid ""
+"Off by default. When on, the plugin contacts the vendor update server "
+"(ahm.mero.pw) to check the licence and download new versions; it sends the "
+"licence key, the site address and the installed version, nothing else. "
+"Permissions are enforced whatever the licence state."
+msgstr ""
+
+#: includes/admin/class-admin.php:151
+msgid "Save settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:156
+msgid "Update licence"
+msgstr ""
+
+#: includes/admin/class-admin.php:166
+msgid ""
+"Form rules copied to every new form while \"Apply to new forms\" is on. "
+"Existing forms are not changed. Entry rules depend on a form's fields, so "
+"they are set on each form."
+msgstr ""
+
+#: includes/admin/class-admin.php:168
+msgid "Apply to new forms"
+msgstr ""
+
+#: includes/admin/class-admin.php:170
+msgid "Save default rules"
+msgstr ""
+
+#: includes/admin/class-admin.php:180
+msgid "Import from Advanced Permissions for Gravity Forms"
+msgstr ""
+
+#: includes/admin/class-admin.php:181
+msgid ""
+"Reads the rules saved by that plugin and converts them. The old rules are "
+"only read: they are never changed or deleted, and the old plugin keeps "
+"working until you deactivate it."
+msgstr ""
+
+#: includes/admin/class-admin.php:183
+msgid "No rules from that plugin were found on this site."
+msgstr ""
+
+#: includes/admin/class-admin.php:189
+#, php-format
+msgid ""
+"Forms: %1$d · form rules: %2$d · entry rules: %3$d · skipped: %4$d · "
+"behaviour changes under \"deny wins\": %5$d"
+msgstr ""
+
+#: includes/admin/class-admin.php:190 includes/admin/class-admin.php:238
+#: includes/admin/class-admin.php:284 includes/rules/class-capabilities.php:82
+#: includes/migration/class-importer.php:176
+msgid "Form"
+msgstr ""
+
+#: includes/admin/class-admin.php:190
+msgid "Rules"
+msgstr ""
+
+#: includes/admin/class-admin.php:190
+msgid "Notes"
+msgstr ""
+
+#: includes/admin/class-admin.php:192
+msgid "in trash"
+msgstr ""
+
+#: includes/admin/class-admin.php:194
+#, php-format
+msgid "%1$d form · %2$d entry"
+msgstr ""
+
+#: includes/admin/class-admin.php:198
+#, php-format
+msgid "Permissions not available on this site, left out: %s"
+msgstr ""
+
+#: includes/admin/class-admin.php:202
+#, php-format
+msgid "%1$s · %2$s: %3$s → %4$s"
+msgstr ""
+
+#: includes/admin/class-admin.php:206
+#, php-format
+msgid ""
+"Several entry rules apply to: %s. They are now combined (deny wins) instead "
+"of using only the last one."
+msgstr ""
+
+#: includes/admin/class-admin.php:213
+msgid "Replace rules already set in Yaso permissions for these forms"
+msgstr ""
+
+#: includes/admin/class-admin.php:214
+msgid "Import now"
+msgstr ""
+
+#: includes/admin/class-admin.php:214
+msgid "Import the rules shown above?"
+msgstr ""
+
+#: includes/admin/class-admin.php:228 includes/admin/class-admin.php:284
+msgid "User"
+msgstr ""
+
+#: includes/admin/class-admin.php:243
+msgid "Check"
+msgstr ""
+
+#: includes/admin/class-admin.php:252
+msgid "This user is exempt: rules never restrict them."
+msgstr ""
+
+#: includes/admin/class-admin.php:256
+msgid "Permission"
+msgstr ""
+
+#: includes/admin/class-admin.php:256
+msgid "Without rules"
+msgstr ""
+
+#: includes/admin/class-admin.php:256
+msgid "Rules say"
+msgstr ""
+
+#: includes/admin/class-admin.php:256
+msgid "Result"
+msgstr ""
+
+#: includes/admin/class-admin.php:263 includes/admin/class-admin.php:263
+msgid "Yes"
+msgstr ""
+
+#: includes/admin/class-admin.php:263 includes/admin/class-admin.php:263
+msgid "No"
+msgstr ""
+
+#: includes/admin/class-admin.php:269
+msgid "Entries: no entry rule restricts this user on this form."
+msgstr ""
+
+#: includes/admin/class-admin.php:269
+#, php-format
+msgid "Entries: entry rules let this user reach %d entries of this form."
+msgstr ""
+
+#: includes/admin/class-admin.php:282
+msgid "Export CSV"
+msgstr ""
+
+#: includes/admin/class-admin.php:284
+msgid "When (UTC)"
+msgstr ""
+
+#: includes/admin/class-admin.php:284
+msgid "Action"
+msgstr ""
+
+#: includes/admin/class-admin.php:284
+msgid "Details"
+msgstr ""
+
+#: includes/admin/class-admin.php:290
+msgid "Nothing recorded yet."
+msgstr ""
+
+#: includes/admin/class-admin.php:341
+#, php-format
+msgid "Imported: %1$d forms · kept as they were: %2$d · failed: %3$d"
+msgstr ""
+
+#: includes/admin/class-admin.php:349
+msgid "Unknown action."
+msgstr ""
+
+#: includes/admin/class-admin.php:411
+msgid "On"
+msgstr ""
+
+#: includes/admin/class-admin.php:438
+msgid "Nothing was saved."
+msgstr ""
+
+#: includes/admin/class-admin.php:438
+msgid "Saved."
+msgstr ""
+
+#: includes/admin/class-admin.php:449
+msgid "Allowed"
+msgstr ""
+
+#: includes/admin/class-admin.php:450
+msgid "Denied"
+msgstr ""
+
+#: includes/admin/class-admin.php:451
+#: includes/admin/class-editor-strings.php:45
+msgid "Inherit"
+msgstr ""
+
+#: includes/admin/class-admin.php:462
+msgid "Rules saved"
+msgstr ""
+
+#: includes/admin/class-admin.php:463
+msgid "Default rules saved"
+msgstr ""
+
+#: includes/admin/class-admin.php:464
+msgid "Settings saved"
+msgstr ""
+
+#: includes/admin/class-admin.php:466
+msgid "Rules copied"
+msgstr ""
+
+#: includes/admin/class-admin.php:467
+msgid "Rules deleted with the form"
+msgstr ""
+
+#: includes/admin/class-admin.php:468
+msgid "Access refused"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:24
+msgid "Form permissions"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:25
+msgid ""
+"What the targeted roles or users may do with this form and its entries."
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:26
+msgid "Entry permissions"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:27
+msgid ""
+"Which entries of this form the targeted roles or users can reach (list, "
+"single entry, print, export, REST API, Views)."
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:28
+msgid "Add rule by role"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:29
+msgid "Add rule by user"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:30
+msgid "No rules: everyone keeps their normal access."
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:31
+msgid "Rule name (optional)"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:32
+msgid "Rule"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:33
+msgid "Roles"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:34
+msgid "Users"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:35
+msgid "Applies to"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:36
+msgid "these"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:37
+msgid "everyone except these"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:38
+msgid "Type 2 or more letters to search users"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:39
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:40
+msgid "Delete rule"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:41
+msgid "Delete this rule?"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:42
+msgid "Move up"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:43
+msgid "Move down"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:44
+msgid "Deny"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:46
+msgid "Allow"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:47
+msgid "Set all:"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:48
+msgid "These users"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:49
+msgid "can see"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:50
+msgid "cannot see"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:51
+msgid "all entries"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:52
+msgid "entries matching all of these conditions"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:53
+msgid "entries matching any of these conditions"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:54
+msgid "Add condition"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:55
+msgid "Field"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:56
+msgid "Entry details"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:57
+msgid "Value"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:58
+msgid "Tip: use {current_user} as the value to mean the user who is looking."
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:59
+msgid "is"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:60
+msgid "is not"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:61
+msgid "greater than"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:62
+msgid "less than"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:63
+msgid "contains"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:64
+msgid "starts with"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:65
+msgid "ends with"
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:66
+msgid "Every rule needs at least one role or user."
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:67
+msgid ""
+"A condition-based entry rule needs at least one condition with a field."
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:68
+msgid "Search failed."
+msgstr ""
+
+#: includes/admin/class-editor-strings.php:69
+msgid "No users found."
+msgstr ""
+
+#: includes/admin/class-editor.php:78
+msgid "The rules editor needs JavaScript."
+msgstr ""
+
+#: includes/admin/class-editor.php:164
+msgid "Created by (user ID)"
+msgstr ""
+
+#: includes/admin/class-editor.php:165
+msgid "Date created"
+msgstr ""
+
+#: includes/admin/class-editor.php:166
+msgid "Source URL"
+msgstr ""
+
+#: includes/admin/class-editor.php:167
+msgid "Payment status"
+msgstr ""
+
+#: includes/admin/class-editor.php:168
+msgid "Transaction ID"
+msgstr ""
+
+#: includes/admin/class-editor.php:169
+msgid "Starred"
+msgstr ""
+
+#: includes/admin/class-editor.php:170
+msgid "Read"
+msgstr ""
+
+#: includes/admin/class-editor.php:171
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-form-tab.php:45 includes/admin/class-form-tab.php:58
+msgid "Permissions"
+msgstr ""
+
+#: includes/admin/class-form-tab.php:65
+msgid ""
+"Rules apply to everyone except administrators and users who manage Yaso "
+"permissions. When several rules apply to a user, a denial always wins over "
+"an allowance; \"Inherit\" keeps the user's normal access."
+msgstr ""
+
+#: includes/admin/class-form-tab.php:69
+msgid "Save permissions"
+msgstr ""
+
+#: includes/admin/class-form-tab.php:71
+msgid "Check what a user can do on this form"
+msgstr ""
+
+#: includes/admin/class-form-tab.php:115 includes/admin/class-form-tab.php:119
+msgid "The rules could not be read."
+msgstr ""
+
+#: includes/admin/class-form-tab.php:139
+msgid "The rules could not be saved. Nothing was changed."
+msgstr ""
+
+#: includes/admin/class-user-search.php:40
+msgid "Too many searches. Wait a minute and try again."
+msgstr ""
+
+#: includes/rules/class-capabilities.php:54
+msgid "Preview form"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:55
+msgid "Edit form fields"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:56
+msgid "Edit form settings"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:57
+msgid "Edit notifications"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:58
+msgid "Edit confirmations"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:59
+msgid "Delete form"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:60
+msgid "Duplicate form"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:63
+msgid "View entries"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:64
+msgid "Edit entries"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:65
+msgid "Delete entries"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:66
+msgid "Export entries"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:69
+msgid "View notes"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:70
+msgid "Add and edit notes"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:83
+msgid "Entries"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:84
+msgid "Entry notes"
+msgstr ""
+
+#: includes/rules/class-capabilities.php:85
+msgid "Add-on feeds and settings"
+msgstr ""
+
+#: includes/rules/class-validator.php:57
+msgid "The rules must be a list."
+msgstr ""
+
+#: includes/rules/class-validator.php:61
+#, php-format
+msgid "A form can have at most %d rules of each kind."
+msgstr ""
+
+#: includes/rules/class-validator.php:68
+#, php-format
+msgid "Rule %1$d: %2$s"
+msgstr ""
+
+#: includes/rules/class-validator.php:90
+msgid "the permissions must be a list."
+msgstr ""
+
+#: includes/rules/class-validator.php:94
+msgid "it contains an unknown permission."
+msgstr ""
+
+#: includes/rules/class-validator.php:100
+msgid "a permission has an unknown state."
+msgstr ""
+
+#: includes/rules/class-validator.php:123
+msgid "unknown effect."
+msgstr ""
+
+#: includes/rules/class-validator.php:126
+msgid "unknown entry selection."
+msgstr ""
+
+#: includes/rules/class-validator.php:132
+msgid "a condition-based rule needs at least one condition."
+msgstr ""
+
+#: includes/rules/class-validator.php:136
+#, php-format
+msgid "at most %d conditions per rule."
+msgstr ""
+
+#: includes/rules/class-validator.php:162
+msgid "a condition is malformed."
+msgstr ""
+
+#: includes/rules/class-validator.php:169
+msgid "a condition uses an unknown field."
+msgstr ""
+
+#: includes/rules/class-validator.php:172
+msgid "a condition uses a field that is not in this form."
+msgstr ""
+
+#: includes/rules/class-validator.php:175
+msgid "a condition uses an unknown operator."
+msgstr ""
+
+#: includes/rules/class-validator.php:178
+msgid "a condition value must be text."
+msgstr ""
+
+#: includes/rules/class-validator.php:182
+msgid "a condition value is too long."
+msgstr ""
+
+#: includes/rules/class-validator.php:199
+msgid "it is malformed."
+msgstr ""
+
+#: includes/rules/class-validator.php:204
+msgid "choose whether it targets roles or users."
+msgstr ""
+
+#: includes/rules/class-validator.php:207
+msgid "unknown target operator."
+msgstr ""
+
+#: includes/rules/class-validator.php:231
+msgid "choose at least one role or user."
+msgstr ""
+
+#: includes/rules/class-validator.php:235
+#, php-format
+msgid "at most %d roles or users per rule."
+msgstr ""
+
+#: includes/rules/class-validator.php:242
+msgid "it targets a role that does not exist."
+msgstr ""
+
+#: includes/rules/class-validator.php:251
+#: includes/rules/class-validator.php:264
+msgid "it targets a user that does not exist."
+msgstr ""
+
+#: includes/integrations/class-gf-abilities.php:220
+#, php-format
+msgid "Permission denied for \"%s\"."
+msgstr ""
+
+#: includes/integrations/class-role-logic.php:84
+msgid "Not logged in"
+msgstr ""
+
+#: includes/integrations/class-role-logic.php:99
+msgid "User role"
+msgstr ""
+
+#: includes/migration/class-importer.php:147
+msgid "The form no longer exists."
+msgstr ""
+
+#: includes/migration/class-importer.php:176
+#, php-format
+msgid "%1$s rule %2$d"
+msgstr ""
+
+#: includes/migration/class-importer.php:176
+msgid "Entry"
+msgstr ""
+
+#: includes/migration/class-importer.php:178
+msgid "unreadable."
+msgstr ""
+
+#: includes/migration/class-importer.php:183
+msgid "none of its roles or users exist any more."
+msgstr ""

@@ -1,0 +1,16 @@
+/vendor/
+/node_modules/
+/.phpunit.cache/
+/build/
+/tests/fixtures/gravityforms/
+composer.lock
+*.log
+*.zip
+.env
+.env.*
+*.pem
+*.key
+*.sql
+*.bak
+.DS_Store
+.phpunit.result.cache
