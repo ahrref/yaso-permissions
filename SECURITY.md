@@ -2,7 +2,13 @@
 
 ## Reporting
 
-Report vulnerabilities privately to the maintainer (mero Tec, https://mero.pw/). Do not open a public issue.
+Please report vulnerabilities privately through GitHub's **Report a vulnerability** button on the repository's **Security** tab (private vulnerability reporting), or contact the maintainer, mero Tec, via https://mero.pw/. Do not open a public issue for security problems.
+
+Include the affected version, steps to reproduce and the impact. You will receive an acknowledgement, and a fix will be released as soon as it is verified.
+
+## Supported versions
+
+Security fixes are provided for the latest release.
 
 ## Design
 
